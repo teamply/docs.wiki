@@ -1,1 +1,4 @@
-TODO
+- ## [[Commit Conventions]]
+- ## [[Git flow]]
+- ## [[Package Structure]]
+- ## [[Google Java code Convention]]
