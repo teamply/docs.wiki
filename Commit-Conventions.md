@@ -17,17 +17,17 @@
 
 ## 예시
 ```
-feat(#2): 회원 가입 API 구현
+enhance(#2): 사용자 요청 헤더의 JWT 토큰 검증 방식 변경
 
-- 회원 권한을 표현하는 Role 객체 정의
-- 회원 가입 요청 객체 정의
-- 권한별 회원 가입 API TC 작성
-- 아직 구현되지 않은 user-app 통신 부를 인터페이스로 대체
-- user-app 통신 부를 포함하는 회원 가입 처리 Service TC 작성
+모든 요청의 최초 진입점이 되는 Gateway의 각 요청의 권한별 인가 처리를 위해 spring-security를 적용하고, 기존 filter 기반의 인증/인가 처리 방식을 security 기반의 인증/인가 처리 방식으로 변경
+- AS-IS : Gateway Filter 기반의 Custom JwtAuthenticateFilter
+- TO-BE : ServerSecurityContextRepository 기반의 Custom SecurityContextRepository
 
-TODO
-- spring-validation을 이용한 입력값 유효성 검증
-- http-client를 이용한 user-app의 회원 생성 API와 연동
+기존 GatewayFilter 기반으로 작성된 인증/인가 로직이 Custom SecurityContextRepository로 이관됨에 따른 Custom Filter 제거
+- AllowsAllRequestFilter
+- JwtAuthorizationFilter
+
+각 micro-service로의 routing 시 적용이 필요한 인증 필터를 수동으로 명시하던 정책 제거
 
 Closes #2
 ```
