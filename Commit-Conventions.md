@@ -10,15 +10,13 @@
 <footer>
 ```
 
-```
-## 
 - scope : Commit 변경에 대한 특정 위치
 - subject : 변경 내용 주제
 - body : 본문, 변경 목적, 참조 근거와 이전 작업과의 구현 차이를 포함
 - footer : 바닥글
 
-
 ## 예시
+```
 feat(#2): 회원 가입 API 구현
 
 - 회원 권한을 표현하는 Role 객체 정의
@@ -34,7 +32,7 @@ TODO
 Closes #2
 ```
 
-
+# Commit keyword
 | type name | description                   |
 | --------- | ----------------------------- |
 | feat      | 새로운 기능에 관한 커밋                 |
