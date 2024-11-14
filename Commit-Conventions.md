@@ -1,3 +1,40 @@
+# 목표
+- 프로젝트에서 진행되는 각 작업에 더 많은 정보를 제공하기 위해 Angular Project에서 권장하는 Commit Message Format에 대한 이해
+
+# 커밋 메시지 형식
+```
+<type>(<scope>): <subject>
+<BLANK LINE>
+<body>
+<BLANK LINE>
+<footer>
+```
+
+```
+## 
+- scope : Commit 변경에 대한 특정 위치
+- subject : 변경 내용 주제
+- body : 본문, 변경 목적, 참조 근거와 이전 작업과의 구현 차이를 포함
+- footer : 바닥글
+
+
+## 예시
+feat(#2): 회원 가입 API 구현
+
+- 회원 권한을 표현하는 Role 객체 정의
+- 회원 가입 요청 객체 정의
+- 권한별 회원 가입 API TC 작성
+- 아직 구현되지 않은 user-app 통신 부를 인터페이스로 대체
+- user-app 통신 부를 포함하는 회원 가입 처리 Service TC 작성
+
+TODO
+- spring-validation을 이용한 입력값 유효성 검증
+- http-client를 이용한 user-app의 회원 생성 API와 연동
+
+Closes #2
+```
+
+
 | type name | description                   |
 | --------- | ----------------------------- |
 | feat      | 새로운 기능에 관한 커밋                 |
